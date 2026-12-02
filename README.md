@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="assets/readme-hero.svg" alt="Felipe Lucas Ruediger Lima: desenvolvimento, C# / .NET e TOTVS Fluig" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="assets/readme-hero-light.svg">
+    <img src="assets/readme-hero.svg" alt="Felipe Lucas Ruediger Lima: desenvolvimento, C# / .NET e TOTVS Fluig" width="100%">
+  </picture>
 </p>
 
 <h1 align="center">Felipe Lucas Ruediger Lima</h1>
@@ -25,7 +28,10 @@ Também fundei a **Brassinatura**, projeto que me aproximou de empreendedorismo,
 Cada exportação de formulário bem-sucedida no Fluig vira um commit e um push automáticos para o GitHub, com o registro em `activity.md` (responsável, data, horário, processo e operação). Desenvolvi essa integração Git sobre a extensão comunitária da Fluiggers para VS Code, para que a equipe saiba quem alterou o quê e quando.
 
 <p align="center">
-  <img src="assets/fluig-pipeline.svg" alt="Fluxo animado: TOTVS Fluig, exportação concluída, Git commit, Git push e histórico no GitHub em activity.md" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="assets/fluig-pipeline-light.svg">
+    <img src="assets/fluig-pipeline.svg" alt="Fluxo animado: TOTVS Fluig, exportação concluída, Git commit, Git push e histórico no GitHub em activity.md" width="100%">
+  </picture>
 </p>
 
 <p align="center">
@@ -39,7 +45,10 @@ Cada exportação de formulário bem-sucedida no Fluig vira um commit e um push 
 ## Stack
 
 <p align="center">
-  <img src="assets/stack-motion.svg" alt="Faixas animadas com a stack: TOTVS Fluig, C#, .NET, SQL Server, JavaScript, Node.js, APIs REST, Git, Express, HTML, CSS, MySQL, GitHub, Figma e Jira; em estudo, Python, Java e C" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack-motion-light.svg">
+    <img src="assets/stack-motion.svg" alt="Faixas animadas com a stack: TOTVS Fluig, C#, .NET, SQL Server, JavaScript, Node.js, APIs REST, Git, Express, HTML, CSS, MySQL, GitHub, Figma e Jira; em estudo, Python, Java e C" width="100%">
+  </picture>
 </p>
 
 **No dia a dia:** TOTVS Fluig · C# · .NET · SQL Server · JavaScript · Node.js · Express · APIs REST · HTML · CSS · MySQL · Git · GitHub · Figma · Jira
